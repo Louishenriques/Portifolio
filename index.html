@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Portfólio | Desenvolvedor</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--bg:#071521;--panel:#0d2233;--text:#f0f9ff;--muted:#a5c2d4;--accent:#38bdf8;--accent2:#67e8f9;--line:#1e3a50}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,12,16,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.15rem}.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:25px;list-style:none;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--accent)}
+.hero{min-height:80vh;display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:50px;padding:75px 0}
+.eyebrow{color:var(--accent2);font-size:.9rem;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.2}
+h1{font-size:clamp(2.5rem,6vw,4.5rem);margin:18px 0}
+h1 span{color:var(--accent)}
+.hero p,.about p{color:var(--muted);max-width:650px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:12px 20px;border-radius:10px;font-weight:700;display:inline-block;transition:.2s}
+.primary{background:var(--accent);color:#111}.secondary{border:1px solid var(--line);color:var(--text)}
+.btn:hover{transform:translateY(-3px)}
+.profile{border:1px solid var(--line);background:linear-gradient(145deg,#12314a,#0b1c2b);border-radius:28px;padding:30px;text-align:center;box-shadow:0 20px 70px #0005}
+.avatar{width:170px;height:170px;border-radius:50%;margin:5px auto 22px;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,#7dd3fc,#0284c7 65%,#12314a);font-size:4.4rem;border:4px solid #ffffff12}
+.profile h2{font-size:1.5rem}.profile p{color:var(--muted);font-size:.9rem;margin-top:8px}
+.tags{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:20px}.tag{border:1px solid var(--line);border-radius:30px;padding:5px 12px;color:var(--muted);font-size:.8rem}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.section-head{margin-bottom:35px}.section-head h2{font-size:2.2rem;margin-top:8px}.section-head p{color:var(--muted);margin-top:10px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
+.about-card,.skill,.project,.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}
+.about-card h3{margin-bottom:15px}.about-card p+p{margin-top:12px}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.skill{text-align:center;transition:.25s}.skill:hover,.project:hover{transform:translateY(-5px);border-color:#38bdf8}
+.skill .symbol{font-size:2rem;margin-bottom:8px}.skill h3{font-size:1.05rem}.skill p{font-size:.85rem;color:var(--muted);margin-top:6px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project{transition:.25s;display:flex;flex-direction:column}.project .icon{font-size:2rem;margin-bottom:18px}.project h3{margin-bottom:10px}.project p{color:var(--muted);font-size:.92rem;flex:1}.project a{color:var(--accent);font-weight:700;margin-top:18px;display:inline-block}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-card h3{margin-bottom:12px}.contact-card p{color:var(--muted)}.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.contact-links a{border:1px solid var(--line);border-radius:10px;padding:10px 15px}.contact-links a:hover{border-color:var(--accent);color:var(--accent)}
+footer{text-align:center;padding:28px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+.reveal{animation:fade .8s ease both}@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto}.profile{max-width:420px;margin:auto}.about,.contact{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr 1fr}.navlinks{gap:12px;font-size:.8rem}}
+@media(max-width:540px){nav{flex-direction:column;gap:12px}.hero{padding:55px 0}.projects{grid-template-columns:1fr}.section-head h2{font-size:1.8rem}.navlinks{flex-wrap:wrap;justify-content:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="logo" href="#inicio">Meu<span>Portfólio.</span></a><ul class="navlinks"><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#habilidades">Habilidades</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#contato">Contato</a></li></ul></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="inicio" style="border:0">
+<div class="reveal"><div class="eyebrow">Portfólio pessoal</div><h1>Olá! Eu sou<br><span>Luís Henrique Pereira Tomé</span></h1><p>Estudante da Fatec Ourinhos e desenvolvedor em formação. Este é o espaço onde apresento um pouco sobre mim, minhas habilidades e os projetos que venho desenvolvendo.</p><div class="btns"><a class="btn primary" href="#projetos">Ver projetos ↗</a><a class="btn secondary" href="#sobre">Sobre mim</a></div></div>
+<div class="profile reveal"><div class="avatar">👨‍💻</div><h2>Luís Henrique Pereira Tomé</h2><p>Estudante · Tecnologia · Criatividade</p><div class="tags"><span class="tag">Desenvolvimento</span><span class="tag">Games</span><span class="tag">Design</span></div></div>
+</section>
+<section id="sobre"><div class="section-head"><div class="eyebrow">Um pouco sobre mim</div><h2>Sobre mim</h2><p>Conheça minha jornada e meus interesses.</p></div><div class="about"><div><p style="color:var(--muted)">Sou estudante e tenho interesse em tecnologia, programação e criação de projetos digitais. Gosto de aprender novas ferramentas, transformar ideias em projetos e desenvolver minhas habilidades para o futuro profissional.</p><p style="color:var(--muted);margin-top:15px">Este portfólio reúne alguns dos conhecimentos que estou adquirindo e trabalhos realizados durante minha trajetória acadêmica.</p></div><div class="about-card"><h3>🎯 Objetivo</h3><p>Aprender continuamente, adquirir experiência prática e construir projetos que demonstrem minha evolução na área de tecnologia.</p></div></div></section>
+<section id="habilidades"><div class="section-head"><div class="eyebrow">O que estou aprendendo</div><h2>Habilidades</h2><p>Ferramentas e tecnologias com as quais tenho contato.</p></div><div class="skills">
+<div class="skill"><div class="symbol">🌐</div><h3>HTML</h3><p>Estrutura de páginas web</p></div><div class="skill"><div class="symbol">🎨</div><h3>CSS</h3><p>Estilo e layout</p></div><div class="skill"><div class="symbol">⚡</div><h3>JavaScript</h3><p>Interatividade</p></div><div class="skill"><div class="symbol">🎵</div><h3>LMMS</h3><p>Produção e edição musical</p></div><div class="skill"><div class="symbol">🎮</div><h3>Unity</h3><p>Desenvolvimento de jogos</p></div><div class="skill"><div class="symbol">🕹️</div><h3>Game Design</h3><p>Ideias e mecânicas</p></div><div class="skill"><div class="symbol">💻</div><h3>GitHub</h3><p>Projetos e versionamento</p></div><div class="skill"><div class="symbol">📚</div><h3>Aprendizado</h3><p>Novas tecnologias</p></div>
+</div></section>
+<section id="projetos"><div class="section-head"><div class="eyebrow">Trabalhos e experiências</div><h2>Meus projetos</h2><p>Conheça alguns dos projetos que desenvolvi.</p></div><div class="projects">
+<div class="project"><div class="icon">🃏</div><h3>Jogo da Memória Pokémon</h3><p>Jogo interativo desenvolvido com tecnologias web, com cartas, regras e elementos visuais inspirados no universo Pokémon.</p><a href="https://louishenriques.github.io/Site-pokemon/" target="_blank" rel="noopener noreferrer">Ver projeto ↗</a></div>
+<div class="project"><div class="icon">🎮</div><h3>Projeto Integrador</h3><p>Projeto acadêmico de desenvolvimento de jogos.</p><a href="https://pedro-darkness.itch.io/fyp" target="_blank" rel="noopener noreferrer">Ver projeto ↗</a></div>
+</div></section>
+<section id="contato"><div class="section-head"><div class="eyebrow">Vamos conversar?</div><h2>Contato</h2><p>Você pode me encontrar nos links abaixo.</p></div><div class="contact"><div class="contact-card"><h3>📬 Entre em contato</h3><p>Estou aberto a conhecer pessoas, trocar ideias e aprender com novas oportunidades.</p><div class="contact-links"><a href="mailto:rickpereiratome@gmail.com">E-mail</a><a href="https://github.com/Louishenriques" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/lu%C3%ADs-henrique-pereira-tom%C3%A9-b93459432/" target="_blank" rel="noopener">LinkedIn</a></div></div><div class="contact-card"><h3>✨ Obrigado pela visita!</h3><p>Este portfólio foi criado como parte de uma atividade acadêmica e representa minha jornada de aprendizado e desenvolvimento.</p></div></div></section>
+</div>
+</main><footer><div class="wrap">© <span id="year"></span> Luís Henrique Pereira Tomé · Desenvolvido com HTML, CSS e JavaScript.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
